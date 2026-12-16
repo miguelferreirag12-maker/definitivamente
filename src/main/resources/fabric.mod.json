@@ -1,0 +1,22 @@
+{
+    "schemaVersion": 1,
+    "id": "autoarmorprot",
+    "version": "${version}",
+    "name": "Auto Armor Prot",
+    "description": "Automatically equips the best armor from your inventory when you open it, scoring only the Protection enchantment. 100% client-side: works on any server.",
+    "authors": [
+        "AutoArmorProt"
+    ],
+    "license": "MIT",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "com.autoarmorprot.client.AutoArmorProtClient"
+        ]
+    },
+    "depends": {
+        "minecraft": "~26.1.2",
+        "java": ">=25",
+        "fabric-api": "*"
+    }
+}
